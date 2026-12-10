@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../assets/logo-wordmark.svg" alt="Cedar AI" width="420">
+  <img src="https://raw.githubusercontent.com/cedar-ai-project/.github/main/assets/logo-wordmark.svg" alt="Cedar AI" width="420">
 </p>
 
 # 🌲 Cedar AI
