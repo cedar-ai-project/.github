@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="../assets/logo-wordmark.svg" alt="Cedar AI" width="420">
+</p>
+
 # 🌲 Cedar AI
 
 **Build some agent-driven, practical, and interesting projects for everyone.**
